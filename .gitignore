@@ -1,0 +1,7 @@
+.idea/
+keys.sh
+venv/
+get_echonest_id.py
+*.DS_Store
+.vagrant/*
+*.pyc
